@@ -27,9 +27,10 @@ def has_intersection(circle_1, circle_2):
 if __name__ == "__main__":
     circle_1 = {"x": 0, "y": 0, "r": 2}
     circle_2 = {"x": 3, "y": 0, "r": 1}
-radius_sum = radius_sum(circle_1, circle_2)
-print(radius_sum)
+radius = radius_sum(circle_1, circle_2)
+print(radius)
 euclid = euclid_distance(circle_1, circle_2)
 print(euclid)
 intersection = has_intersection(circle_1, circle_2)
 print(intersection)
+
